@@ -1,8 +1,14 @@
 # software-factory
 
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![GitHub stars](https://img.shields.io/github/stars/itguruhaseeb/software-factory?style=social)](https://github.com/itguruhaseeb/software-factory/stargazers)
+
 A starter kit for an autonomous software factory with Claude.
 
 A backlog item goes in. Tested, inspected work comes out on a branch, ready for a pull request. People set the rules and read a sample of merged work.
+
+**If this repo helps you, give it a star.** Stars tell us which parts to build next and help other teams find it.
 
 This repository is the working code for the Blast Radius essay [Build a Software Factory With Claude](https://haseebafsar.substack.com/p/build-a-software-factory-with-claude).
 
@@ -99,8 +105,20 @@ Six yes: a factory. Four or five: a workshop. Three or fewer: a demo.
 
 This is a starter kit, not a product. It has not been tuned on your codebase. Agent runs cost money: start with low budgets and one builder. Read the first runs' `progress.md` and audit log yourself before you let it run on a schedule.
 
+## Roadmap
+
+- An example project that runs end to end, with its feature list, progress file and audit log.
+- A cost report per run in `progress.md`.
+- A browser-based inspector for web apps.
+
+Ideas and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Credit and license
+
+Created by **Haseeb Afsar** for the [Blast Radius](https://haseebafsar.substack.com) newsletter.
+
+Licensed under the [Apache License 2.0](LICENSE): free to use, change and ship, including in commercial work. If you redistribute it or a derivative, keep the [NOTICE](NOTICE) file, which carries the credit. A link back to this repository is appreciated. To cite it in a paper or a talk, use the **Cite this repository** button on GitHub ([CITATION.cff](CITATION.cff)).
+
 ## Get the next issue
 
-New failure cases and tests for agent builders, by email: [Blast Radius](https://haseebafsar.substack.com/subscribe).
-
-MIT License.
+New failure cases and tests for agent builders, by email: [subscribe to Blast Radius](https://haseebafsar.substack.com/subscribe).
