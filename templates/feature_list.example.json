@@ -1,0 +1,16 @@
+{
+  "features": [
+    {
+      "id": "F001",
+      "category": "functional",
+      "description": "A user can add a task with a title and see it at the top of the list",
+      "steps": [
+        "Open the app",
+        "Type a title and press Enter",
+        "The new task shows at the top of the list",
+        "An empty title shows an error and adds nothing"
+      ],
+      "passes": false
+    }
+  ]
+}
