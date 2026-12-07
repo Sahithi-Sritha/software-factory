@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "software-factory"
+version = "0.1.0"
+description = "A starter kit for an autonomous software factory with Claude: intake, plan, build, inspect, gate."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["claude-agent-sdk>=0.1.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["factory", "factory.prompts"]
+
+[tool.setuptools.package-data]
+"factory.prompts" = ["*.md"]
