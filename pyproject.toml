@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "A starter kit for an autonomous software factory with Claude: intake, plan, build, inspect, gate."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = ["claude-agent-sdk>=0.1.0"]
 
 [project.optional-dependencies]
