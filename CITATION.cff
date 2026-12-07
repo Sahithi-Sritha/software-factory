@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "software-factory: a starter kit for an autonomous software factory with Claude"
+authors:
+  - family-names: Afsar
+    given-names: Haseeb
+version: 0.1.0
+date-released: 2026-12-07
+license: Apache-2.0
+repository-code: "https://github.com/itguruhaseeb/software-factory"
+url: "https://haseebafsar.substack.com/p/build-a-software-factory-with-claude"
+keywords:
+  - claude
+  - claude-code
+  - agent-sdk
+  - ai-agents
+  - autonomous-agents
+  - software-factory
