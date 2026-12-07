@@ -1,0 +1,14 @@
+# Copy to the root of the repository the factory works on.
+[factory]
+test_command = "./init.sh test"   # the gate. Exit 0 means pass.
+parallel_builders = 3
+max_features_per_run = 3
+max_tries = 3
+builder_max_turns = 60
+inspector_max_turns = 30
+builder_budget_usd = 5.0
+inspector_budget_usd = 2.0
+run_timeout_s = 3600
+# model = "claude-..."           # leave unset to use the SDK default
+merge = "branch"                  # "branch" leaves factory/<id> for a pull request; "local" merges into base_branch
+base_branch = "main"
